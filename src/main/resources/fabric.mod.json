@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "chronicles-menu",
+  "version": "${version}",
+  "name": "Chronicles Menu",
+  "description": "Custom main menu background and loading screen slideshow",
+  "authors": [],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.chronicles.menu.ChroniclesMenuMod"
+    ]
+  },
+  "mixins": [
+    "chronicles-menu.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.0",
+    "minecraft": ">=26.2",
+    "fabric-api": "*"
+  }
+}
